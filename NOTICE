@@ -1,0 +1,97 @@
+WORKKK / AI 上班模拟器
+=======================
+
+SPDX-FileCopyrightText: 2026 谢之舟 (zhizhou-xiee) <tingchenhou6@gmail.com>
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+Copyright (C) 2026 谢之舟 (zhizhou-xiee)
+Source: https://github.com/zhizhou-xiee/workkk
+
+本项目按 GNU Affero 通用公共许可证第 3 版或更新版本授权，许可证全文见 LICENSE。
+This program is licensed under the GNU Affero General Public License v3.0
+or later. The full text is in the file LICENSE.
+
+
+附加条款（依 GPLv3 §7 / ADDITIONAL TERMS under GPLv3 §7）
+--------------------------------------------------------
+
+以下条款仅适用于 zhizhou-xiee 拥有版权、因而有权授权的材料。它们是 GPLv3
+§7(b) 与 §7(c) 明文允许的附加条款，不限制 AGPL 授予的使用、修改与再分发自由。
+
+The following terms apply only to material for which zhizhou-xiee owns the
+copyright and can grant permission. They are additional terms expressly
+permitted by GPLv3 sections 7(b) and 7(c), and do not restrict the freedoms
+to use, modify, and redistribute that the AGPL grants.
+
+§7(b) 保留署名 / Preservation of author attributions
+
+    你必须在源码中、以及在作品显示的「适当法律声明」（Appropriate Legal
+    Notices，见 AGPL §5(d)）中，保留以下署名：
+
+        WORKKK / AI 上班模拟器 — 作者 谢之舟 (zhizhou-xiee)
+        https://github.com/zhizhou-xiee/workkk
+
+    对于本作品这样的交互式网页与网络程序，运行界面必须保留可见的作者署名
+    和取得对应源码的链接。
+
+    You must retain the attribution above in the source code and in the
+    Appropriate Legal Notices displayed by the work (see AGPL section 5(d)).
+    For an interactive web and network program such as this one, the running
+    interface must keep a visible author credit and a link through which users
+    can obtain the Corresponding Source.
+
+§7(c) 不得谎称来源 / No misrepresentation of origin
+
+    不得将本作品或基于它的作品表述为你自己的独立原创。修改过的版本必须以
+    合理、醒目的方式标明它不同于原版，包括注明「基于 WORKKK 修改」、
+    修改日期与主要修改内容。
+
+    You may not misrepresent this work, or a work based on it, as your own
+    independent original creation. Modified versions must be marked in
+    reasonable and prominent ways as different from the original, including
+    the modification date and a summary of the material changes.
+
+
+独立实现与权利边界 / Independent implementation and scope
+---------------------------------------------------------
+
+本项目由 zhizhou-xiee 在没有参考或复制任何特定第三方代码仓库的情况下完成，
+并保留 README 中列出的 AI 协作与测试贡献。这个声明不主张对「AI 上班模拟器」、
+工资与精力系统、商店、成就、MCP 服务器等抽象想法、常见功能或通用机制拥有
+排他权；相似想法完全可能由不同的人独立想到。
+
+受版权保护的是本仓库的具体表达，包括源码、文案、界面设计、数据配置以及这些
+内容的具体组合。直接复制或实质性改编这些表达时，必须遵守本许可证和上述署名
+与来源条款。
+
+This project was implemented by zhizhou-xiee without reference to or copying
+code from any specific third-party repository, while retaining the AI
+collaboration and testing credits listed in the README. This statement does
+not claim exclusive rights in abstract ideas, common features, or general
+mechanics such as an AI workplace simulator, salary and energy systems, shops,
+achievements, or an MCP server; similar ideas may be created independently.
+
+Copyright protects this repository's specific expression, including its source
+code, text, interface design, data configuration, and their particular
+combination. Copying or materially adapting that expression remains subject to
+this license and the attribution and origin terms above.
+
+第三方名称、商标与材料仍归各自权利人所有，本项目不因收录或提及它们而主张
+相关权利。
+
+Third-party names, trademarks, and materials remain the property of their
+respective rights holders; their inclusion or mention does not assert ownership.
+
+
+如何合规使用 / How to comply
+----------------------------
+
+1. 保留 LICENSE 和本 NOTICE 文件
+2. 保留源文件头部的 SPDX 与附加条款提示
+3. 在运行界面上保留作者署名和对应源码链接
+4. 衍生作品同样按 AGPL-3.0-or-later 授权
+5. 标明修改日期与主要修改内容，不得谎称来源
+6. 如果修改后通过网络供他人使用，依 AGPL §13 向所有远程用户提供那一版的对应源码
+
+AGPL 允许商业使用，但不允许把修改版闭源运行，也不会免除署名与来源义务。
+如需在这些条件之外使用，请通过原始仓库的 Issue 联系作者。

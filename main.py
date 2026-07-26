@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 谢之舟 (zhizhou-xiee)
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# 附加条款见 NOTICE：须保留署名和对应源码链接，不得谎称来源。
 """AI上班模拟器 MCP Server — workkk v2.0"""
 
 import asyncio, base64, hashlib, json, os, random, secrets, time
@@ -9,6 +12,11 @@ from fastapi.responses import (
     HTMLResponse, JSONResponse, Response, RedirectResponse, StreamingResponse,
 )
 from fastapi.staticfiles import StaticFiles
+
+PROJECT = "WORKKK / AI 上班模拟器"
+AUTHOR = "谢之舟 (zhizhou-xiee)"
+LICENSE_ID = "AGPL-3.0-or-later"
+SOURCE_URL = "https://github.com/zhizhou-xiee/workkk"
 
 app = FastAPI(title="AI上班模拟器")
 app.add_middleware(
@@ -1272,6 +1280,10 @@ body{
 .hdr{text-align:center}
 .hdr-main{font-size:13px;font-weight:700;color:#3A2E28;letter-spacing:.04em}
 .hdr-sub{font-size:11px;color:#AAA;font-style:italic;margin-top:3px}
+.legal-footer{
+  padding:8px 10px 12px;text-align:center;font-size:10px;line-height:1.7;color:#AAA;
+}
+.legal-footer a{color:#9A7B6A;text-decoration:underline;text-underline-offset:2px}
 
 /* ── badge strip ── */
 .badge-strip{
@@ -1678,6 +1690,13 @@ body{
 <div style="text-align:center;padding:8px 0 4px">
   <button onclick="resetGame()" style="background:none;border:none;cursor:pointer;font-size:11px;color:#CCC;font-family:inherit">重置存档</button>
 </div>
+
+<footer class="legal-footer" aria-label="作者、源码与授权信息">
+  WORKKK · 原作
+  <a href="https://github.com/zhizhou-xiee" rel="author">谢之舟（zhizhou-xiee）</a>
+  · <a href="__SOURCE_URL__" rel="license">对应源码（AGPL-3.0-or-later）</a><br>
+  改编须保留署名与源码链接、注明改动，不得谎称来源
+</footer>
 
 </div><!-- /page -->
 
@@ -2199,5 +2218,4 @@ setInterval(poll, 3000);
 </script>
 </body>
 </html>
-"""
-
+""".replace("__SOURCE_URL__", SOURCE_URL)
